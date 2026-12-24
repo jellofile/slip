@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:">
+<title>slip</title>
+<link rel="stylesheet" href="slip.css">
+</head>
+<body>
+<div id="shell">
+
+  <div id="frame">
+    <header class="band">
+      <h1 class="word" aria-label="slip">sl<b>i</b>p</h1>
+      <button id="lookBtn" class="tool" title="Switch between matching your system, light and dark"></button>
+      <button id="newBtn" class="flip">New</button>
+    </header>
+
+    <nav id="tabs">
+      <button data-tab="slips" class="on">Slips</button>
+      <button data-tab="clips">Clips</button>
+      <button data-tab="code">Code</button>
+      <button data-tab="timer">Timer</button>
+      <button data-tab="web">Web</button>
+    </nav>
+
+    <section id="pg-slips" class="page">
+      <div class="findwrap">
+        <input id="find" type="text" placeholder="Search slips" spellcheck="false" autocomplete="off">
+        <button id="todayBtn" class="plain" title="Open today's slip (Ctrl+Alt+D)">Today</button>
+      </div>
+      <div id="tagbar"></div>
+      <div id="rows"></div>
+      <footer id="tally"></footer>
+    </section>
+
+    <section id="pg-clips" class="page" hidden>
+      <div class="bar">
+        <span id="clipNote">Recording</span>
+        <span class="gap"></span>
+        <button id="clipPause" class="mini">Pause</button>
+        <button id="clipClear" class="mini">Clear</button>
+      </div>
+      <div id="clipRows" class="scroll"></div>
+    </section>
+
+    <section id="pg-code" class="page" hidden>
+      <div class="findwrap">
+        <input id="codeFind" type="text" placeholder="Search code, or #tag" spellcheck="false" autocomplete="off">
+        <select id="codeLang" aria-label="Language"></select>
+      </div>
+      <div id="codeRows" class="scroll"></div>
+    </section>
+
+    <section id="pg-timer" class="page" hidden>
+      <div id="tmodes">
+        <button data-m="count" class="on">Countdown</button>
+        <button data-m="pomo">Pomodoro</button>
+        <button data-m="watch">Stopwatch</button>
+      </div>
+      <div id="tface">10:00</div>
+      <div id="tsub"></div>
+      <div id="tbar"><span id="tfill"></span></div>
+      <div id="tpresets"></div>
+      <input id="tlabel" type="text" placeholder="What is it for? (optional)" spellcheck="false" autocomplete="off">
+      <div id="tact">
+        <button id="tgo" class="flip big">Start</button>
+        <button id="treset" class="plain">Reset</button>
+      </div>
+    </section>
+
+    <section id="pg-web" class="page" hidden>
+      <div class="webbar">
+        <button id="wBack" class="mini" title="Back">&lsaquo;</button>
+        <button id="wFwd" class="mini" title="Forward">&rsaquo;</button>
+        <button id="wReload" class="mini">Reload</button>
+        <input id="wUrl" type="text" placeholder="Address or search" spellcheck="false" autocomplete="off">
+        <button id="wExt" class="mini" title="Open in your browser">Open</button>
+      </div>
+      <div class="launch" id="launch">
+        <button data-url="https://claude.ai/new">Claude</button>
+        <button data-url="https://chatgpt.com/">ChatGPT</button>
+        <button data-url="https://gemini.google.com/app">Gemini</button>
+        <button data-url="https://copilot.microsoft.com/">Copilot</button>
+      </div>
+      <div id="webhost"><p>Pick a site above, or type an address.</p></div>
+    </section>
+  </div>
+
+  <section id="noteView" hidden>
+    <header class="band">
+      <button id="backBtn" class="tool">&lsaquo; Slips</button>
+      <span class="gap"></span>
+      <button id="pinBtn" class="tool">Pin</button>
+      <button id="killBtn" class="tool">Delete</button>
+    </header>
+    <div id="doc"></div>
+    <footer id="fmt">
+      <button data-f="head">Heading</button>
+      <button data-f="check">Checklist</button>
+      <button data-f="dot">Bullets</button>
+      <button data-f="code">Code</button>
+    </footer>
+  </section>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "name": "slip",
+  "version": "0.1.0",
+  "description": "A notes drawer that slides in from the right edge of the screen.",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "build": "esbuild ui/src/slip.js --bundle --minify --format=iife --target=chrome130 --outfile=ui/app.js",
+    "start": "npm run build && electron .",
+    "dist": "npm run build && electron-builder"
+  },
+  "dependencies": {
+    "koffi": "^3.5.1"
+  },
+  "devDependencies": {
+    "@tiptap/core": "^3.35.3",
+    "@tiptap/extension-code-block-lowlight": "^3.35.3",
+    "@tiptap/extension-image": "^3.35.3",
+    "@tiptap/extension-table": "^3.35.3",
+    "@tiptap/extensions": "^3.35.3",
+    "@tiptap/markdown": "^3.35.3",
+    "@tiptap/pm": "^3.35.3",
+    "@tiptap/starter-kit": "^3.35.3",
+    "@tiptap/suggestion": "^3.35.3",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "highlight.js": "^11.11.1",
+    "lowlight": "^3.3.0"
+  },
+  "build": {
+    "appId": "dev.slip.app",
+    "productName": "slip",
+    "files": [
+      "src/**",
+      "ui/**",
+      "!ui/src/**",
+      "assets/**",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "assets/icon.png",
+      "category": "Utility"
+    }
+  }
+}
