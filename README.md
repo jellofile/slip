@@ -99,14 +99,25 @@ The hotkey (`combo`), width (`wide`) and slide time in ms (`span`) are the first
 
 Gothic A1 is under the SIL Open Font License, see `ui/fonts/LICENSE.txt`. slip uses Electron, Tiptap (ProseMirror), lowlight and highlight.js, esbuild and koffi.
 
-
-## Final Notes
-
-i made it as my own little thing but decided to release it in case if its helpful (thats why theres only one commit.)
-if it is helpful, drop a star! It would make my day :)
-
-also, i did use AI in the process of making this, so if that makes you uncomfortable, feel free not to use it. I mainly used it to refactor code that was already written by me and some UI polish ups so that if a kind soul decided to contribute to this project, it would be easy for them. 
-
 ## Contributing
 
 Go check out CONTRIBUTING.md!
+
+If something's broken, don't be afraid to open an issue. 
+
+## Final Notes
+
+i made it as my own little thing but decided to release it in case if its helpful (thats why theres only a few commits.)
+if it is helpful, drop a star! It would make my day :)
+
+Also, I haven't really tested the Linux side of this, so be wary. On Windows, if something breaks, or you just wanna stop the process, head over to task manager and end "slip."
+
+also, i did use AI in the process of making this, so if that makes you uncomfortable, feel free not to use it. I mainly used it to refactor code that was already written by me and some UI polish ups so that if a kind soul decided to contribute to this project, it would be easy for them. 
+
+if it is helpful, drop a star! It would make my day :)
+
+Starring helps also bring visibility to this project, and if you did, thank you so much, it means so much to me ❤️.  Have a good one!
+
+
+
+
